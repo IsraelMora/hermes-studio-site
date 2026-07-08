@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Hermes Studio — AI features that pay for themselves</title>
+<style>
+:root{--bg:#0b0d10;--fg:#e8ecf1;--muted:#9aa4b2;--accent:#4f8cff;--card:#14181d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+header{padding:80px 0 40px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.1;letter-spacing:-.02em}
+h1 span{color:var(--accent)}
+.sub{color:var(--muted);font-size:20px;margin-top:20px;max-width:640px}
+.cta{display:inline-block;margin-top:32px;background:var(--accent);color:#fff;padding:14px 28px;border-radius:10px;text-decoration:none;font-weight:600}
+.cta.ghost{background:transparent;border:1px solid #2a3340;color:var(--fg);margin-left:12px}
+section{padding:48px 0;border-top:1px solid #1c2128}
+h2{font-size:26px;margin-bottom:24px;letter-spacing:-.01em}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid #1f252c;border-radius:14px;padding:24px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card .price{color:var(--accent);font-weight:700;font-size:22px;margin:8px 0}
+.card p{color:var(--muted);font-size:15px}
+.steps{counter-reset:s;list-style:none}
+.steps li{position:relative;padding:14px 0 14px 44px;color:var(--muted)}
+.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:12px;width:28px;height:28px;background:var(--accent);color:#fff;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px}
+.steps b{color:var(--fg)}
+footer{padding:60px 0;color:var(--muted);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>AI features for your SaaS<br/>that <span>pay for themselves</span>.</h1>
+  <p class="sub">We ship one high-ROI AI feature into your product in 2–3 weeks, measured against a metric we agree on up front. No ML team required. Fixed price, no surprises.</p>
+  <a class="cta" href="#teardown">Get a free AI Feature Teardown</a>
+  <a class="cta ghost" href="#contact">Talk to us</a>
+</header>
+
+<section id="teardown">
+  <h2>Free AI Feature Teardown</h2>
+  <p class="sub" style="margin-top:0">Tell us your product. We send back 2–3 concrete AI features with estimated ROI, tailored to how your users actually use it. Zero pitch — it's just value. If it's useful, we talk about building it.</p>
+</section>
+
+<section>
+  <h2>Packages</h2>
+  <div class="grid">
+    <div class="card"><h3>AI Feature Teardown</h3><div class="price">Free</div><p>A documented plan: 2–3 AI features for your product, each with an estimated ROI and a success metric.</p></div>
+    <div class="card"><h3>AI Feature Sprint</h3><div class="price">$4k–8k fixed</div><p>One feature, shipped in 2–3 weeks against an agreed metric. 50% upfront, 50% on delivery. If we miss the metric on us, we iterate a week free.</p></div>
+    <div class="card"><h3>AI Retainer</h3><div class="price">$1.5k–3k/mo</div><p>Ongoing AI feature development and maintenance for teams shipping continuously.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><b>Teardown.</b> We analyze your product and send 2–3 AI features with ROI.</li>
+    <li><b>Sprint.</b> You pick one. We agree on a success metric and ship in 2–3 weeks.</li>
+    <li><b>Measure.</b> We prove the metric moved. You keep the feature and the code.</li>
+  </ol>
+</section>
+
+<section id="contact">
+  <h2>Talk to us</h2>
+  <p class="sub" style="margin-top:0">Send your product URL and we'll reply with a teardown. Email: <b>isramora3@gmail.com</b></p>
+  <a class="cta" href="mailto:isramora3@gmail.com">Request a teardown</a>
+</section>
+
+<footer>Hermes Studio — AI feature development for SaaS B2B.</footer>
+</div>
+</body>
+</html>
